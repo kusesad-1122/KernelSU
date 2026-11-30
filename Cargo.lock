@@ -1057,8 +1057,18 @@ version = "0.1.0"
 dependencies = [
  "anyhow",
  "bindgen",
+ "bzip2",
+ "flate2",
  "libc",
  "log",
+ "lz4",
+ "lzma-rust2 0.16.5",
+ "prost",
+ "regex-lite",
+ "sha2 0.11.0",
+ "tempfile",
+ "zip",
+ "zstd",
 ]
 
 [[package]]
@@ -1070,7 +1080,6 @@ dependencies = [
  "android_logger",
  "anyhow",
  "base16ct",
- "bindgen",
  "chrono",
  "clap",
  "const_format",
@@ -1083,6 +1092,7 @@ dependencies = [
  "is_executable",
  "java-properties",
  "jwalk",
+ "ksu-core",
  "ksuinit",
  "libc",
  "log",
